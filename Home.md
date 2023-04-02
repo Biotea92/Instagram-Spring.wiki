@@ -10,6 +10,12 @@ Rest API 서버로 좀 더 Spring에 집중하여 구현하기 위해 클라이�
 - 절대 하드코딩 하지 않으며 단위테스트를 잘 작성한다. 
 - 각 API의 기능들을 기능적으로 잘 동작할 수 있게 고민해서 로직을 작성한다. 
 
+## 📖 배포 환경
+- Java : openJDK 17
+- Spring boot 3.0.5
+- AWS EC2 micro.t2, RAM 1GB, vCPU 1, 볼륨 20GiB 
+- Database : MySQL Community (AWS RDS : t3.micro) RAM 1GB, vCPU 2, 볼륨 20GiB
+
 ## 📖 개발 상세 내용 
 [01. 프로젝트 컨벤션](https://github.com/Kwoojong/Instagram-Spring/wiki/01.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [02. CI / CD](https://github.com/Kwoojong/Instagram-Spring/wiki/02.-CI---CD)  

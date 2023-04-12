@@ -12,3 +12,9 @@ Rest API 서버로 좀 더 Spring에 집중하여 구현하기 위해 클라이�
 [04. Rest API 설계](https://github.com/Kwoojong/Instagram-Spring/wiki/04.-Rest-API-%EC%84%A4%EA%B3%84)  
 [05. ERD 및 Entity 관계도](https://github.com/Kwoojong/Instagram-Spring/wiki/05.-ERD-%EB%B0%8F-Entity%EA%B4%80%EA%B3%84%EB%8F%84)  
 [06. 프로젝트 아키텍처 소개](https://github.com/Kwoojong/Instagram-Spring/wiki/06.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%86%8C%EA%B0%9C)
+
+## 📖 배포 환경
+- Java : openJDK 17
+- Spring boot 3.0.5
+- AWS EC2 micro.t2, RAM 1GB, vCPU 1, 볼륨 20GiB
+- Database : MySQL Community (AWS RDS : t3.micro) RAM 1GB, vCPU 2, 볼륨 20GiB

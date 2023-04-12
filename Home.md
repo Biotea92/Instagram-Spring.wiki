@@ -9,4 +9,5 @@ Rest API 서버로 좀 더 Spring에 집중하여 구현하기 위해 클라이�
 [01. 프로젝트 컨벤션](https://github.com/Kwoojong/Instagram-Spring/wiki/01.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [02. CI / CD](https://github.com/Kwoojong/Instagram-Spring/wiki/02.-CI---CD)  
 [03. JWT 인증하기 시나리오](https://github.com/Kwoojong/Instagram-Spring/wiki/03.-JWT-%EC%9D%B8%EC%A6%9D%ED%95%98%EA%B8%B0-flow)  
-[04. Rest API 설계](https://github.com/Kwoojong/Instagram-Spring/wiki/04.-Rest-API-%EC%84%A4%EA%B3%84)
+[04. Rest API 설계](https://github.com/Kwoojong/Instagram-Spring/wiki/04.-Rest-API-%EC%84%A4%EA%B3%84)  
+[05. ERD 및 Entity 관계도](https://github.com/Kwoojong/Instagram-Spring/wiki/05.-ERD-%EB%B0%8F-Entity%EA%B4%80%EA%B3%84%EB%8F%84)
